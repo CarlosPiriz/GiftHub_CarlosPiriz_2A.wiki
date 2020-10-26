@@ -1,1 +1,10 @@
-Welcome to the GiftHub_CarlosPiriz_2A wiki!
+**Bienvenido a mi wiki de Trap Argentino**
+
+![](https://revistawatt.com/wp-content/uploads/2019/03/TRAPEROS-2.jpg)
+
+
+
+
+
+
+****ENAMORADO DE LA CALLE PAAAAAAAAAAAAAAAAAAAAA****
