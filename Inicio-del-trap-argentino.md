@@ -15,7 +15,7 @@ Todo comienza con un pequeño niño llamado Alejo el cual estaba enamorado del h
 Siguendo estos, sus mandamientos, un 11 de marzo de 2012 en el quinto escalón del parque Rivadavia nace la competición más grande de freesyle de sudamerica 
 
 
-**Origen**
+### **Origen**
 
 Este género empezó a gestarse en los encuentros en plazas y la disciplina del Freestyle, con pioneros del género encabezando los incipientes movimientos como Frescolate (campeón de la primera edición de Red Bull 2005), o Mustafá Yoda (creador de la competencia A cara de Perro, una de las primeras competencias de Freestyle en Argentina). Durante el transcurso de la primera década del siglo, el movimiento se va expandiendo por todo Argentina.
 
@@ -33,6 +33,50 @@ Este cambio se ve acompañado por un fuerte hincapié en la concienciación por 
 
 
 ![](https://a.wattpad.com/cover/95558112-352-k707052.jpg)
+
+
+### ****Modalidades****
+
+
+Hay varias modalidades de competencia que organizaba el Quinto Escalón a lo largo de la temporada. Algunas de ellas son:
+
+1vs1
+Es el estilo de batalla más común. Un MC se mide contra el otro. Se hace piedra, papel o tijera y el que gana elige si comienza él o su contrincante. Cada MC tiene que improvisar en 12 compases y lograr una aceptación masiva en la plaza; cuando uno termina, comienza su contrincante. Al terminar, el jurado elige a un ganador, o puede dar réplica, lo que equivale a un empate. En ese caso la batalla debe seguir una vuelta más. Si esto sucede, el que rapeó último ahora debe comenzar. Si se llega a una tercera réplica, la batalla entra en el 4x4. En esta instancia los MCs rapean intercaladamente por tiempo indefinido, cuatro compases cada uno. Los jurados deben levantar su mano cuando tienen elegido al ganador. Cuando todos los jurados levantan la mano, la batalla termina.
+
+Actual ganador : MKS
+
+2vs2
+Funciona similar al 1vs1, pero en equipos de dos contra dos. Rapea el primer integrante del primer equipo, luego el primer integrante del segundo equipo, después el segundo integrante del primer equipo, y por último el segundo integrante del segundo equipo. El jurado vota usando el mismo sistema que en el 1vs1. En semifinal y final, la primera réplica también suele ser obligatoria. Cuando se llega al 4x4, cada equipo debe elegir a un delegado para que compita.
+
+Actual Campeón : Klan & Replik
+
+3vs3
+Utiliza el mismo sistema que el 2vs2, pero con un integrante más. Así, cuando los tres integrantes de cada equipo terminan de rapear intercaladamente, el jurado vota. En semifinal y final, la primera réplica también suele ser obligatoria. Cuando se llega al 4x4, cada equipo debe elegir a un delegado para que compita.
+
+Actual Campeón : Auge Team (Dam, Nacho y Ecko)
+
+1vs1 4x4
+En las ediciones 4x4 de 1vs1, se suelen dar 40 o 60 segundos, y durante este tiempo los dos MCs deben rapear intercaladamente cuatro compases cada uno. A la tercera réplica, se hace el 4x4 por tiempo indefinido, y el jurado levanta la mano cuando haya tomado una decisión. Cuando todos los jurados levantan la mano, la batalla termina y se vota al ganador.
+
+2vs2 4x4
+Es el mismo sistema que el 1vs1 4x4, pero con equipos de dos integrantes.
+
+3vs3 4x4
+Este formato se realizó dos veces en la historia del Quinto Escalón, durante el 2016 y 2017, utilizando este formato como cierre del evento.
+
+La competencia se realiza con un 1vs1 convencional, hasta que se llegue a una cantidad de MCs pautada previamente. En el caso de la edición del 2016, fueron 5 MCs. Cuando se llega a ese número, pasan primero dos de los cinco MCs a competir entre sí, y los demás forman una fila. A partir de ahí comienza un sistema de "ganador queda en cancha" que termina cuando uno de los MCs ha logrado vencer a todos los demás. El primero que lo logra se convierte en el campeón.
+
+Actual Campeón : Replik
+
+2vs1
+Este formato se realizó sólo una vez en la historia del Quinto Escalón, durante el 2016.
+
+Los MCs se anotan con equipos de a dos. Cuando les toca competir, hacen piedra papel o tijera. El que gana elige si su equipo empieza con un solo MC, contra los dos del rival, o con los dos MCs, contra uno solo del rival. En el caso del equipo que compite con un solo MC, el equipo elige internamente quién va a ser el MC que pasa. El ganador del piedra, papel o tijera también elige quién empieza. El MC que rapea solo tendrá 12 o 16 compases, y el equipo con dos participantes, compartirá esos 12 o 16 compases de la manera que elija.
+
+Si el jurado vota réplica, la situación se invierte. El equipo en el que rapearon ambos integrantes, debe elegir qué MC va a pasar. Por el otro lado, el equipo en el que un MC rapeó solo, recupera a su compañero. En caso de una segunda réplica, se vuelve a hacer un piedra, papel o tijera, y el ganador vuelve a elegir si su equipo compite con un solo MC contra los dos del rival, o viceversa. En esta instancia, el equipo que pase con un solo MC, no puede repetir el MC elegido en la ronda anterior; debe pasar el otro. En esta instancia la modalidad es 4x4 y la competencia termina cuando el jurado levanta la mano.
+
+Actual Campeón : Klan & Replik
+
 
 
 
