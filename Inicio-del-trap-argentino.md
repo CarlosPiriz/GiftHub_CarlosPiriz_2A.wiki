@@ -18,7 +18,7 @@ Siguendo estos, sus mandamientos, un 11 de marzo de 2012 en el quinto escalón d
 
 
 
-| Raperos        | Quintos Ganados   | 
+| Raperos        | Quintos Ganados   |    |
 | ------------- |:-------------:| -----:|
 | Acru      | 2 |   ![](https://pm1.narvii.com/6512/c26eb71710592bad27a4f56af66d248eb8d1e363_128.jpg)   |
 | Dani    | 2    |   ![](https://pm1.narvii.com/7427/822bb84d2f3348717414bc262d0b2b742722739dr1-320-320v2_128.jpg)  |
