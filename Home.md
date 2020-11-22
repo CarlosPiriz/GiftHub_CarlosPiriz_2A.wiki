@@ -1,6 +1,6 @@
 **Bienvenido a mi wiki de Trap Argentino**
 
-!(https://revistawatt.com/wp-content/uploads/2019/03/TRAPEROS-2.jpg))
+[![](https://revistawatt.com/wp-content/uploads/2019/03/TRAPEROS-2.jpg)](inicio del trap argentino)
 
 
 
